@@ -1,0 +1,31 @@
+{
+  "name": "creavue-storybook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Storybook reference for the Creavue design system — consumes join-the-movement-design-system (tokens + CSS) as a dependency.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Creavue",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/levonsargsyan1990/creavue-storybook.git"
+  },
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "build": "storybook build"
+  },
+  "dependencies": {
+    "join-the-movement-design-system": "github:levonsargsyan1990/join-the-movement-design-system#v0.1.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^8.6.14",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/addon-themes": "^8.6.14",
+    "@storybook/blocks": "^8.6.14",
+    "@storybook/html": "^8.6.14",
+    "@storybook/html-vite": "^8.6.14",
+    "storybook": "^8.6.14",
+    "vite": "^5.4.11"
+  }
+}
